@@ -1,8 +1,8 @@
-package com.springbootai.controller;
+package com.example.springbootai.controller;
 
-import com.springbootai.dto.ChatRequest;
-import com.springbootai.dto.ChatResponse;
-import com.springbootai.service.ChatService;
+import com.example.springbootai.dto.ChatRequest;
+import com.example.springbootai.dto.ChatResponse;
+import com.example.springbootai.service.ChatService;
 import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -30,3 +30,4 @@ public class ChatController {
         return chatService.chat("Explain Spring Boot in one sentence.");
     }
 }
+

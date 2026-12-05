@@ -1,6 +1,6 @@
-package com.springbootai.service;
+package com.example.springbootai.service;
 
-import com.springbootai.dto.ChatResponse;
+import com.example.springbootai.dto.ChatResponse;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
 
@@ -21,3 +21,4 @@ public class ChatService {
         return new ChatResponse(answer);
     }
 }
+

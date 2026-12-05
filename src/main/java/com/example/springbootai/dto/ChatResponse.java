@@ -1,4 +1,5 @@
-package com.springbootai.dto;
+package com.example.springbootai.dto;
 
 public record ChatResponse(String answer) {
 }
+

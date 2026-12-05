@@ -1,4 +1,4 @@
-package com.springbootai.exception;
+package com.example.springbootai.exception;
 
 import java.util.stream.Collectors;
 
@@ -23,3 +23,4 @@ public class GlobalExceptionHandler {
         return problem;
     }
 }
+

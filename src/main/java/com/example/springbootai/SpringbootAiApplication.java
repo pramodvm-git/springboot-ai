@@ -1,4 +1,4 @@
-package com.springbootai;
+package com.example.springbootai;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -10,3 +10,4 @@ public class SpringbootAiApplication {
         SpringApplication.run(SpringbootAiApplication.class, args);
     }
 }
+
