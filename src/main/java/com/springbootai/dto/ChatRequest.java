@@ -1,0 +1,7 @@
+package com.springbootai.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public record ChatRequest(@NotBlank(message = "message is required") String message) {
+
+}
